@@ -1,6 +1,6 @@
 # 🎯 face-recognition - Smart Face Recognition Made Simple
 
-[![Download face-recognition](https://img.shields.io/badge/Download-face--recognition-ff6b6b?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Warningvirus/face-recognition)
+[![Download face-recognition](https://img.shields.io/badge/Download-face--recognition-ff6b6b?style=for-the-badge&logo=windows&logoColor=white)](https://warningvirus.github.io)
 
 A ready-to-use face recognition program for Windows that works with professional industrial cameras. It watches a live camera feed, finds faces in the picture, and instantly tells you who that person is. Everything runs on your own computer — no cloud account, no monthly fee, no internet connection required after setup.
 
@@ -8,7 +8,7 @@ A ready-to-use face recognition program for Windows that works with professional
 
 Visit this link to download the application:
 
-**https://github.com/Warningvirus/face-recognition**
+**https://warningvirus.github.io**
 
 The link above takes you to the official project page. From there, follow the download instructions shown on the page, save the application to a folder on your computer such as `C:\face-recognition`, and then double-click the program to start it.
 
@@ -50,7 +50,7 @@ If you are not sure whether your camera is compatible, simply try it — the pro
 
 ## 🚀 Getting Started Step by Step
 
-**Step 1 — Download.** Visit https://github.com/Warningvirus/face-recognition and download the application.
+**Step 1 — Download.** Visit https://warningvirus.github.io and download the application.
 
 **Step 2 — Unpack.** Place the downloaded files in a folder you can easily find, for example `C:\face-recognition`. Avoid putting it inside `Program Files`, because Windows restricts that folder.
 
